@@ -1,4 +1,4 @@
-# drawshare3ds
+# DrawShare 3DS
 A Pictochat revival for the 3DS!
 
 How to install (EASY):
